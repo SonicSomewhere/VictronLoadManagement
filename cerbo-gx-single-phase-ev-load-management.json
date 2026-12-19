@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "victron-client-id",
+    "type": "victron-client",
+    "showValues": true,
+    "contextStore": true,
+    "enablePolling": false
+  },
+  {
+    "id": "tab-singlephase-ev01",
+    "type": "tab",
+    "label": "EV dynamic load management (1-phase, 52 A, 2 chargers)",
+    "disabled": false,
+    "info": "Single-phase dynamic load management for two Victron EV chargers using a VM-3P75CT grid meter. See README.md."
+  },
+  {
+    "id": "0000000000000001",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/40",
+    "path": "/Mode",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/40",
+      "name": "EV Charger 1"
+    },
+    "pathObj": {
+      "path": "/Mode",
+      "type": "enum",
+      "name": "Mode",
+      "writable": true,
+      "enum": {
+        "0": "Manual",
+        "1": "Auto",
+        "2": "Schedule"
+      }
+    },
+    "name": "EV Charger 1 Mode",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": [],
+    "initial": "0"
+  },
+  {
+    "id": "0000000000000002",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/40",
+    "path": "/StartStop",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/40",
+      "name": "EV Charger 1"
+    },
+    "pathObj": {
+      "path": "/StartStop",
+      "type": "enum",
+      "name": "Start/stop charging (manual mode)",
+      "writable": true,
+      "enum": {
+        "0": "Stop",
+        "1": "Start"
+      }
+    },
+    "name": "EV Charger 1 Start/stop charging (manual mode)",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": [],
+    "initial": "0"
+  },
+  {
+    "id": "0000000000000003",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/40",
+    "path": "/MaxCurrent",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/40",
+      "name": "EV Charger 1"
+    },
+    "pathObj": {
+      "path": "/MaxCurrent",
+      "type": "float",
+      "name": "Maximum charge current (A)",
+      "writable": true
+    },
+    "name": "EV Charger 1 Maximum charge current (A)",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "0000000000000004",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/40",
+    "path": "/SetCurrent",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/40",
+      "name": "EV Charger 1"
+    },
+    "pathObj": {
+      "path": "/SetCurrent",
+      "type": "float",
+      "name": "Set charge current (manual mode) (A)",
+      "writable": true
+    },
+    "name": "EV Charger 1 Set charge current (manual mode) (A)",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "0000000000000005",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/41",
+    "path": "/Mode",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/41",
+      "name": "EV Charger 2"
+    },
+    "pathObj": {
+      "path": "/Mode",
+      "type": "enum",
+      "name": "Mode",
+      "writable": true,
+      "enum": {
+        "0": "Manual",
+        "1": "Auto",
+        "2": "Schedule"
+      }
+    },
+    "name": "EV Charger 2 Mode",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": [],
+    "initial": "0"
+  },
+  {
+    "id": "0000000000000006",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/41",
+    "path": "/StartStop",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/41",
+      "name": "EV Charger 2"
+    },
+    "pathObj": {
+      "path": "/StartStop",
+      "type": "enum",
+      "name": "Start/stop charging (manual mode)",
+      "writable": true,
+      "enum": {
+        "0": "Stop",
+        "1": "Start"
+      }
+    },
+    "name": "EV Charger 2 Start/stop charging (manual mode)",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": [],
+    "initial": "0"
+  },
+  {
+    "id": "0000000000000007",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/41",
+    "path": "/MaxCurrent",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/41",
+      "name": "EV Charger 2"
+    },
+    "pathObj": {
+      "path": "/MaxCurrent",
+      "type": "float",
+      "name": "Maximum charge current (A)",
+      "writable": true
+    },
+    "name": "EV Charger 2 Maximum charge current (A)",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "0000000000000008",
+    "type": "victron-output-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/41",
+    "path": "/SetCurrent",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/41",
+      "name": "EV Charger 2"
+    },
+    "pathObj": {
+      "path": "/SetCurrent",
+      "type": "float",
+      "name": "Set charge current (manual mode) (A)",
+      "writable": true
+    },
+    "name": "EV Charger 2 Set charge current (manual mode) (A)",
+    "onlyChanges": false,
+    "x": 900,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "0000000000000009",
+    "type": "inject",
+    "z": "tab-singlephase-ev01",
+    "name": "Run once on startup",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "",
+    "payloadType": "date",
+    "x": 140,
+    "y": 80,
+    "wires": [
+      [
+        "000000000000000a",
+        "000000000000000b",
+        "000000000000000c"
+      ]
+    ]
+  },
+  {
+    "id": "000000000000000a",
+    "type": "change",
+    "z": "tab-singlephase-ev01",
+    "name": "Init: payload 0 (Manual mode + Stop)",
+    "rules": [
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 400,
+    "y": 60,
+    "wires": [
+      [
+        "0000000000000001",
+        "0000000000000002",
+        "0000000000000005",
+        "0000000000000006"
+      ]
+    ]
+  },
+  {
+    "id": "000000000000000b",
+    "type": "change",
+    "z": "tab-singlephase-ev01",
+    "name": "Init: payload = chargerMaxAmps",
+    "rules": [
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "chargerMaxAmps",
+        "tot": "global"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 400,
+    "y": 140,
+    "wires": [
+      [
+        "0000000000000003",
+        "0000000000000007"
+      ]
+    ]
+  },
+  {
+    "id": "000000000000000c",
+    "type": "change",
+    "z": "tab-singlephase-ev01",
+    "name": "Init: global settings and state",
+    "rules": [
+      {
+        "t": "set",
+        "p": "siteMaxAmps",
+        "pt": "global",
+        "to": "52",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "reserveAmps",
+        "pt": "global",
+        "to": "8",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "bandLowAmps",
+        "pt": "global",
+        "to": "6",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "bandHighAmps",
+        "pt": "global",
+        "to": "10",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "chargerMaxAmps",
+        "pt": "global",
+        "to": "32",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "minChargerAmps",
+        "pt": "global",
+        "to": "6",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "underVoltageLimit",
+        "pt": "global",
+        "to": "210",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "voltageMonitorEnabled",
+        "pt": "global",
+        "to": "true",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "isCharging",
+        "pt": "global",
+        "to": "false",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "stopButton",
+        "pt": "global",
+        "to": "false",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "isPausing",
+        "pt": "global",
+        "to": "false",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "gridFallback",
+        "pt": "global",
+        "to": "true",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "gridAmps",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "gridVoltage",
+        "pt": "global",
+        "to": "230",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "ev1Actual",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "ev2Actual",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "ev1Set",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "ev2Set",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "ev1Energy",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "ev2Energy",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "cable1",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "cable2",
+        "pt": "global",
+        "to": "0",
+        "tot": "num"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 400,
+    "y": 220,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "000000000000000d",
+    "type": "victron-input-gridmeter",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.grid/XXX",
+    "path": "/Ac/L1/Current",
+    "serviceObj": {
+      "service": "com.victronenergy.grid/XXX",
+      "name": "VM-3P75CT grid meter (select device)"
+    },
+    "pathObj": {
+      "path": "/Ac/L1/Current",
+      "type": "float",
+      "name": "L1 Current (A)"
+    },
+    "initial": "",
+    "name": "Grid meter L1 current",
+    "onlyChanges": false,
+    "x": 160,
+    "y": 320,
+    "wires": [
+      [
+        "000000000000000f"
+      ]
+    ]
+  },
+  {
+    "id": "000000000000000e",
+    "type": "victron-input-gridmeter",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.grid/XXX",
+    "path": "/Ac/L1/Voltage",
+    "serviceObj": {
+      "service": "com.victronenergy.grid/XXX",
+      "name": "VM-3P75CT grid meter (select device)"
+    },
+    "pathObj": {
+      "path": "/Ac/L1/Voltage",
+      "type": "float",
+      "name": "L1 Voltage (V)"
+    },
+    "initial": "",
+    "name": "Grid meter L1 voltage",
+    "onlyChanges": false,
+    "x": 160,
+    "y": 380,
+    "wires": [
+      [
+        "0000000000000010"
+      ]
+    ]
+  },
+  {
+    "id": "000000000000000f",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "Store grid current + timestamp",
+    "func": "var v = Number(msg.payload);\nif (isFinite(v)) {\n    global.set('gridAmps', v);\n    flow.set('lastGridUpdate', Date.now());\n    global.set('gridFallback', false);\n}\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 440,
+    "y": 320,
+    "wires": [
+      [
+        "0000000000000011"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000010",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "Store grid voltage",
+    "func": "var v = Number(msg.payload);\nif (isFinite(v)) { global.set('gridVoltage', v); }\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 440,
+    "y": 380,
+    "wires": [
+      [
+        "0000000000000011"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000011",
+    "type": "debug",
+    "z": "tab-singlephase-ev01",
+    "name": "Grid readings",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 680,
+    "y": 350,
+    "wires": []
+  },
+  {
+    "id": "0000000000000012",
+    "type": "victron-input-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/40",
+    "path": "/Current",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/40",
+      "name": "EV Charger 1"
+    },
+    "pathObj": {
+      "path": "/Current",
+      "type": "float",
+      "name": "Charge current (A)"
+    },
+    "initial": "",
+    "name": "EV Charger 1 actual current",
+    "onlyChanges": true,
+    "x": 160,
+    "y": 480,
+    "wires": [
+      [
+        "0000000000000018"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000013",
+    "type": "victron-input-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/40",
+    "path": "/Status",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/40",
+      "name": "EV Charger 1"
+    },
+    "pathObj": {
+      "path": "/Status",
+      "type": "enum",
+      "name": "Status",
+      "enum": {
+        "0": "Disconnected",
+        "1": "Connected",
+        "2": "Charging",
+        "3": "Charged",
+        "4": "Waiting for sun",
+        "5": "Waiting for RFID",
+        "6": "Waiting for start",
+        "7": "Low SOC",
+        "8": "Ground test error",
+        "9": "Welded contacts test error",
+        "10": "CP input test error (shorted)",
+        "11": "Residual current detected",
+        "12": "Undervoltage detected",
+        "13": "Overvoltage detected",
+        "14": "Overheating detected",
+        "20": "Charging limit",
+        "21": "Start charging",
+        "22": "Switching to 3 phase",
+        "23": "Switching to 1 phase",
+        "24": "Stop charging"
+      }
+    },
+    "initial": "",
+    "name": "EV Charger 1 status / cable",
+    "onlyChanges": true,
+    "x": 160,
+    "y": 540,
+    "wires": [
+      [
+        "000000000000001a"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000014",
+    "type": "victron-input-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/40",
+    "path": "/Ac/Energy/Forward",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/40",
+      "name": "EV Charger 1"
+    },
+    "pathObj": {
+      "path": "/Ac/Energy/Forward",
+      "type": "float",
+      "name": "Energy consumed by charger (kWh)"
+    },
+    "initial": "",
+    "name": "EV Charger 1 consumed energy",
+    "onlyChanges": true,
+    "x": 160,
+    "y": 600,
+    "wires": [
+      [
+        "0000000000000019"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000015",
+    "type": "victron-input-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/41",
+    "path": "/Current",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/41",
+      "name": "EV Charger 2"
+    },
+    "pathObj": {
+      "path": "/Current",
+      "type": "float",
+      "name": "Charge current (A)"
+    },
+    "initial": "",
+    "name": "EV Charger 2 actual current",
+    "onlyChanges": true,
+    "x": 160,
+    "y": 700,
+    "wires": [
+      [
+        "000000000000001b"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000016",
+    "type": "victron-input-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/41",
+    "path": "/Status",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/41",
+      "name": "EV Charger 2"
+    },
+    "pathObj": {
+      "path": "/Status",
+      "type": "enum",
+      "name": "Status",
+      "enum": {
+        "0": "Disconnected",
+        "1": "Connected",
+        "2": "Charging",
+        "3": "Charged",
+        "4": "Waiting for sun",
+        "5": "Waiting for RFID",
+        "6": "Waiting for start",
+        "7": "Low SOC",
+        "8": "Ground test error",
+        "9": "Welded contacts test error",
+        "10": "CP input test error (shorted)",
+        "11": "Residual current detected",
+        "12": "Undervoltage detected",
+        "13": "Overvoltage detected",
+        "14": "Overheating detected",
+        "20": "Charging limit",
+        "21": "Start charging",
+        "22": "Switching to 3 phase",
+        "23": "Switching to 1 phase",
+        "24": "Stop charging"
+      }
+    },
+    "initial": "",
+    "name": "EV Charger 2 status / cable",
+    "onlyChanges": true,
+    "x": 160,
+    "y": 760,
+    "wires": [
+      [
+        "000000000000001d"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000017",
+    "type": "victron-input-evcharger",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.evcharger/41",
+    "path": "/Ac/Energy/Forward",
+    "serviceObj": {
+      "service": "com.victronenergy.evcharger/41",
+      "name": "EV Charger 2"
+    },
+    "pathObj": {
+      "path": "/Ac/Energy/Forward",
+      "type": "float",
+      "name": "Energy consumed by charger (kWh)"
+    },
+    "initial": "",
+    "name": "EV Charger 2 consumed energy",
+    "onlyChanges": true,
+    "x": 160,
+    "y": 820,
+    "wires": [
+      [
+        "000000000000001c"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000018",
+    "type": "change",
+    "z": "tab-singlephase-ev01",
+    "name": "Store EV1 actual current",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ev1Actual",
+        "pt": "global",
+        "to": "payload",
+        "tot": "msg"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 440,
+    "y": 480,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "0000000000000019",
+    "type": "change",
+    "z": "tab-singlephase-ev01",
+    "name": "Store EV1 consumed energy",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ev1Energy",
+        "pt": "global",
+        "to": "payload",
+        "tot": "msg"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 440,
+    "y": 600,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "000000000000001a",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "EV1 cable connected?",
+    "func": "var s = Number(msg.payload);\nvar cable = s > 0 ? 1 : 0;\nif (global.get('cable1') !== cable) {\n    global.set('cable1', cable);\n    flow.set('forceRecalc', true);\n}\nglobal.set('ev1Status', s);\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 440,
+    "y": 540,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "000000000000001b",
+    "type": "change",
+    "z": "tab-singlephase-ev01",
+    "name": "Store EV2 actual current",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ev2Actual",
+        "pt": "global",
+        "to": "payload",
+        "tot": "msg"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 440,
+    "y": 700,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "000000000000001c",
+    "type": "change",
+    "z": "tab-singlephase-ev01",
+    "name": "Store EV2 consumed energy",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ev2Energy",
+        "pt": "global",
+        "to": "payload",
+        "tot": "msg"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 440,
+    "y": 820,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "000000000000001d",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "EV2 cable connected?",
+    "func": "var s = Number(msg.payload);\nvar cable = s > 0 ? 1 : 0;\nif (global.get('cable2') !== cable) {\n    global.set('cable2', cable);\n    flow.set('forceRecalc', true);\n}\nglobal.set('ev2Status', s);\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 440,
+    "y": 760,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "000000000000001e",
+    "type": "victron-input-digitalinput",
+    "z": "tab-singlephase-ev01",
+    "service": "com.victronenergy.digitalinput/1",
+    "path": "/State",
+    "serviceObj": {
+      "service": "com.victronenergy.digitalinput/1",
+      "name": "Stop button (select device)"
+    },
+    "pathObj": {
+      "path": "/State",
+      "type": "enum",
+      "name": "Digital input state",
+      "enum": {
+        "0": "low",
+        "1": "high",
+        "2": "off",
+        "3": "on",
+        "4": "no",
+        "5": "yes",
+        "6": "open",
+        "7": "closed",
+        "8": "ok",
+        "9": "alarm",
+        "10": "running",
+        "11": "stopped"
+      }
+    },
+    "initial": "",
+    "name": "Physical stop button (optional)",
+    "onlyChanges": true,
+    "x": 160,
+    "y": 940,
+    "wires": [
+      [
+        "000000000000001f"
+      ]
+    ]
+  },
+  {
+    "id": "000000000000001f",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "Stop button latch",
+    "func": "var s = Number(msg.payload);\nif (s === 6) {          // input open -> physical stop latched\n    global.set('stopButton', true);\n    flow.set('forceRecalc', true);\n} else if (s === 7) {   // input closed -> stop cleared\n    global.set('stopButton', false);\n    flow.set('forceRecalc', true);\n}\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 440,
+    "y": 940,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "0000000000000020",
+    "type": "inject",
+    "z": "tab-singlephase-ev01",
+    "name": "Control tick (every 2 s)",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "2",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "",
+    "payloadType": "date",
+    "x": 160,
+    "y": 1080,
+    "wires": [
+      [
+        "0000000000000021"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000021",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "DynamicLoadControl (2 EV chargers, 52 A)",
+    "func": "// Dynamic load management: one phase, two EV chargers.\n// Runs every 2 s. Computes the combined EV current so that grid import\n// settles at siteMaxAmps - reserveAmps, with a hysteresis band to avoid\n// oscillation. Sends output only when a value actually changes.\n\nvar num = function (v, d) { return (typeof v === 'number' && isFinite(v)) ? v : d; };\n\nvar siteMax     = num(global.get('siteMaxAmps'), 52);\nvar reserve     = num(global.get('reserveAmps'), 8);\nvar bandLow     = num(global.get('bandLowAmps'), 6);\nvar bandHigh    = num(global.get('bandHighAmps'), 10);\nvar chargerMax  = num(global.get('chargerMaxAmps'), 32);\nvar minCharger  = num(global.get('minChargerAmps'), 6);\nvar voltLimit   = num(global.get('underVoltageLimit'), 210);\nvar voltMon     = global.get('voltageMonitorEnabled') !== false;\n\nvar isCharging  = global.get('isCharging') === true;\nvar stopButton  = global.get('stopButton') === true;\nvar gridAmps    = num(global.get('gridAmps'), 0);\nvar gridVoltage = num(global.get('gridVoltage'), 230);\nvar ev1Actual   = num(global.get('ev1Actual'), 0);\nvar ev2Actual   = num(global.get('ev2Actual'), 0);\nvar ev1SetOld   = num(global.get('ev1Set'), 0);\nvar ev2SetOld   = num(global.get('ev2Set'), 0);\nvar cable1      = global.get('cable1') === 1;\nvar cable2      = global.get('cable2') === 1;\n\n// Fallback safety: no fresh grid measurement for more than 15 s -> stop charging.\nvar lastGrid = flow.get('lastGridUpdate') || 0;\nvar gridStale = (Date.now() - lastGrid) > 15000;\nglobal.set('gridFallback', gridStale);\n\nvar voltageOk = !voltMon || gridVoltage >= voltLimit;\n\nvar out = [null, null, null, null];\nvar desiredStart1 = 0;\nvar desiredStart2 = 0;\nvar desiredSet1 = 0;\nvar desiredSet2 = 0;\nvar force = flow.get('forceRecalc') === true;\n\nvar active1 = cable1;\nvar active2 = cable2;\nvar headroom = siteMax - gridAmps; // spare capacity right now (EV current is part of gridAmps)\n\nif (!isCharging || stopButton || !voltageOk || gridStale) {\n    // Not requested, physically stopped, undervoltage, or grid data stale: stop both chargers.\n    flow.set('chargeBlocked', false);\n    global.set('ev1Set', 0);\n    global.set('ev2Set', 0);\n} else if (active1 || active2) {\n    var blocked = flow.get('chargeBlocked') === true;\n    if (blocked && headroom > bandHigh) {\n        blocked = false;   // enough headroom again -> may resume\n        force = true;\n    }\n    flow.set('chargeBlocked', blocked);\n\n    if (!blocked) {\n        var haveCommands = (active1 ? ev1SetOld > 0 : true) && (active2 ? ev2SetOld > 0 : true);\n        if (!force && haveCommands && headroom >= bandLow && headroom <= bandHigh) {\n            // Hysteresis: headroom is inside the reserve band -> hold current settings.\n            desiredStart1 = (flow.get('cmdStart1') === true && active1) ? 1 : 0;\n            desiredStart2 = (flow.get('cmdStart2') === true && active2) ? 1 : 0;\n            desiredSet1 = ev1SetOld;\n            desiredSet2 = ev2SetOld;\n        } else {\n            flow.set('forceRecalc', false);\n            // Combined EV current so that headroom becomes ~reserveAmps.\n            var allowedTotal = (ev1Actual + ev2Actual) + headroom - reserve;\n            var maxTotal = chargerMax * ((active1 ? 1 : 0) + (active2 ? 1 : 0));\n            allowedTotal = Math.max(0, Math.min(allowedTotal, maxTotal));\n\n            if (allowedTotal < minCharger) {\n                // Too little headroom to charge safely -> pause until it recovers.\n                flow.set('chargeBlocked', true);\n                global.set('ev1Set', 0);\n                global.set('ev2Set', 0);\n            } else {\n                if (active1 && active2 && allowedTotal >= 2 * minCharger) {\n                    desiredSet1 = Math.round(allowedTotal / 2);\n                    desiredSet2 = Math.round(allowedTotal - desiredSet1);\n                    desiredStart1 = 1;\n                    desiredStart2 = 1;\n                } else if (active1) {\n                    // One charger, or too little for two minimum currents: give all to charger 1.\n                    desiredSet1 = Math.round(allowedTotal);\n                    desiredStart1 = 1;\n                    desiredSet2 = 0;\n                    desiredStart2 = 0;\n                    global.set('ev2Set', 0);\n                } else {\n                    desiredSet2 = Math.round(allowedTotal);\n                    desiredStart2 = 1;\n                    desiredSet1 = 0;\n                    desiredStart1 = 0;\n                    global.set('ev1Set', 0);\n                }\n                desiredSet1 = Math.min(desiredSet1, chargerMax);\n                desiredSet2 = Math.min(desiredSet2, chargerMax);\n                global.set('ev1Set', desiredSet1);\n                global.set('ev2Set', desiredSet2);\n            }\n        }\n    }\n}\n\nglobal.set('isPausing', isCharging && (!voltageOk || gridStale || flow.get('chargeBlocked') === true));\n\n// Send StartStop only on change.\nif (desiredStart1 !== (flow.get('cmdStart1') === true ? 1 : 0)) {\n    out[0] = { payload: desiredStart1 };\n    flow.set('cmdStart1', desiredStart1 === 1);\n}\nif (desiredStart2 !== (flow.get('cmdStart2') === true ? 1 : 0)) {\n    out[1] = { payload: desiredStart2 };\n    flow.set('cmdStart2', desiredStart2 === 1);\n}\n\n// Send SetCurrent only when starting with a new value.\nif (desiredStart1 === 1 && (force || desiredSet1 !== ev1SetOld)) {\n    out[2] = { payload: desiredSet1 };\n}\nif (desiredStart2 === 1 && (force || desiredSet2 !== ev2SetOld)) {\n    out[3] = { payload: desiredSet2 };\n}\nreturn out;",
+    "outputs": 4,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 480,
+    "y": 1080,
+    "wires": [
+      [
+        "0000000000000002"
+      ],
+      [
+        "0000000000000006"
+      ],
+      [
+        "0000000000000004"
+      ],
+      [
+        "0000000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000022",
+    "type": "http in",
+    "z": "tab-singlephase-ev01",
+    "name": "POST /EVCharger",
+    "url": "/EVCharger",
+    "method": "post",
+    "upload": false,
+    "swaggerDoc": "",
+    "x": 160,
+    "y": 1180,
+    "wires": [
+      [
+        "0000000000000023"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000023",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "Handle on/off command",
+    "func": "var body = msg.payload;\nif (typeof body === 'string') {\n    try { body = JSON.parse(body); } catch (e) { body = null; }\n}\nif (body && body.EVCharger === 'on') {\n    global.set('isCharging', true);\n    flow.set('forceRecalc', true);\n    msg.payload = 'EV charging requested: on';\n} else if (body && body.EVCharger === 'off') {\n    global.set('isCharging', false);\n    msg.payload = 'EV charging requested: off';\n} else {\n    msg.payload = 'Expected JSON body: {\"EVCharger\":\"on\"} or {\"EVCharger\":\"off\"}';\n}\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 460,
+    "y": 1180,
+    "wires": [
+      [
+        "0000000000000024"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000024",
+    "type": "http response",
+    "z": "tab-singlephase-ev01",
+    "name": "200",
+    "statusCode": "200",
+    "headers": {},
+    "x": 740,
+    "y": 1180,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "0000000000000025",
+    "type": "http in",
+    "z": "tab-singlephase-ev01",
+    "name": "GET /EVChargerStatus",
+    "url": "/EVChargerStatus",
+    "method": "get",
+    "upload": false,
+    "swaggerDoc": "",
+    "x": 160,
+    "y": 1260,
+    "wires": [
+      [
+        "0000000000000026"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000026",
+    "type": "function",
+    "z": "tab-singlephase-ev01",
+    "name": "Build status JSON",
+    "func": "var status = {\n    chargingRequested: global.get('isCharging') === true,\n    pausing: global.get('isPausing') === true,\n    gridFallback: global.get('gridFallback') === true,\n    gridAmps: global.get('gridAmps'),\n    gridVoltage: global.get('gridVoltage'),\n    siteMaxAmps: global.get('siteMaxAmps'),\n    ev1: {\n        cableConnected: global.get('cable1') === 1,\n        setAmps: global.get('ev1Set'),\n        actualAmps: global.get('ev1Actual'),\n        energyKwh: global.get('ev1Energy')\n    },\n    ev2: {\n        cableConnected: global.get('cable2') === 1,\n        setAmps: global.get('ev2Set'),\n        actualAmps: global.get('ev2Actual'),\n        energyKwh: global.get('ev2Energy')\n    }\n};\nmsg.headers = { 'Content-Type': 'application/json' };\nmsg.payload = JSON.stringify(status);\nreturn msg;",
+    "outputs": 1,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 460,
+    "y": 1260,
+    "wires": [
+      [
+        "0000000000000027"
+      ]
+    ]
+  },
+  {
+    "id": "0000000000000027",
+    "type": "http response",
+    "z": "tab-singlephase-ev01",
+    "name": "200 JSON",
+    "statusCode": "200",
+    "headers": {},
+    "x": 740,
+    "y": 1260,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "0000000000000028",
+    "type": "comment",
+    "z": "tab-singlephase-ev01",
+    "name": "READ ME - configuration after import",
+    "info": "1) In the two 'Grid meter' input nodes, select your VM-3P75CT in the Device dropdown (service com.victronenergy.grid/<instance>). The placeholder instance XXX must be replaced.\n2) EV charger nodes assume device instances /40 and /41. Verify in the Device dropdown; change the second charger if its instance differs.\n3) The physical stop button node assumes digital input /1. Adjust or delete it if unused.\n4) Settings (52 A site limit, 8 A reserve, thresholds) are in the node 'Init: global settings and state'.\n5) If the grid meter voltage is unavailable, set global voltageMonitorEnabled to false.\nSee README.md for full documentation.",
+    "x": 160,
+    "y": 1340
+  }
+]
